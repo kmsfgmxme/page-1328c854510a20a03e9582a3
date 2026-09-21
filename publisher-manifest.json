@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "756a86ecb69be85bf62279b7",
+  "owner": "kmsfgmxme",
+  "repo": "page-1328c854510a20a03e9582a3",
+  "title": "小黄鸭(COCODUCK)",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "1328c854510a20a03e9582a3",
+      "a": "小黄鸭(COCODUCK)",
+      "b": "2027最新官网",
+      "entity": "小黄鸭(COCODUCK)",
+      "brand": "小黄鸭(COCODUCK)",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "8e4596481516497507db05fee46f23cab9a2519149aa967253fb07968127c57f",
+      "content": {
+        "primary_entity": "小黄鸭(COCODUCK)",
+        "keyword1": "小黄鸭(COCODUCK)",
+        "keyword2": "2027最新官网",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备选择合适客户端，订阅导入后即可使用。",
+          "AI_CLIENTS_TITLE": "客户端选择",
+          "AI_CLOSING_TEXT": "选好套餐后在客户端导入订阅，按需调整设备与线路。",
+          "AI_CLOSING_TITLE": "开始配置",
+          "AI_DESCRIPTION": "，面向需要稳定海外加速的用户提供多档订阅方案。基础版适合轻量浏览与基础流媒体，旗舰版增加 IPLC 专线与全节点流媒体解锁，团队版支持多设备与定制路由。按设备选择客户端后导入订阅即可使用，套餐支持月付或年付。",
+          "AI_FEATURES_INTRO": "套餐选择、设备数量与订阅周期是配置前需要确认的三件事。",
+          "AI_FEATURES_TITLE": "选择要点",
+          "AI_FEATURE_TEXT_1": "基础版每月 100GB 流量，支持 3 台设备，适合个人日常浏览。",
+          "AI_FEATURE_TEXT_2": "旗舰版每月 300GB 流量，支持 5 台设备，提供 IPLC 专线。",
+          "AI_FEATURE_TEXT_3": "团队版每月 1000GB 流量，支持 20 台设备，可定制路由。",
+          "AI_FEATURE_TITLE_1": "套餐对比",
+          "AI_FEATURE_TITLE_2": "设备匹配",
+          "AI_FEATURE_TITLE_3": "周期选择",
+          "AI_GUIDE_INTRO": "小黄鸭(COCODUCK)提供月付与年付订阅，配置涉及选择套餐、确认设备和导入订阅三个环节。",
+          "AI_GUIDE_TITLE": "配置步骤",
+          "AI_HERO_INTRO": "小黄鸭(COCODUCK)围绕稳定加速与多设备使用设计，提供基础版、旗舰版和团队版三档订阅。不同套餐在流量、设备数量和节点类型上有区分，可按使用场景选择月付或年付。",
+          "AI_HERO_SUBTITLE": "多档订阅灵活选",
+          "AI_HIGHLIGHT_1": "三档套餐可选",
+          "AI_HIGHLIGHT_2": "支持月付与年付",
+          "AI_HIGHLIGHT_3": "按设备匹配客户端",
+          "AI_PLANS_INTRO": "三档套餐在流量、设备数和节点能力上逐级提升，可按需对比。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "根据日常流量和设备数量，在基础版、旗舰版、团队版之间选择。",
+          "AI_STEP_TEXT_2": "确认设备系统与订阅周期，查看对应适配说明。",
+          "AI_STEP_TEXT_3": "按照客户端文档导入订阅，完成连接配置。",
+          "AI_STEP_TITLE_1": "选择服务",
+          "AI_STEP_TITLE_2": "查看适配",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_VISUAL_TITLE": "小黄鸭加速配置",
+          "AI_FAQ_ANSWER_1": "基础版每月 100GB 流量，支持 3 台设备同时在线；旗舰版每月 300GB 流量，支持 5 台设备；团队版每月 1000GB 流量，支持 20 台设备。可按人数和用量挑。",
+          "AI_FAQ_ANSWER_2": "在同一时间保持连接的设备数量有限制，基础版 3 台、旗舰版 5 台、团队版 20 台。超量后新设备上线可能挤掉已有连接。",
+          "AI_FAQ_ANSWER_3": "年付比月付更划算。基础版年付 ¥150，旗舰版年付 ¥350，团队版年付 ¥850，均按对应月费乘十折算。",
+          "AI_FAQ_ANSWER_4": "登录后复制订阅链接，在客户端里粘贴导入并更新订阅，选择节点即可连接。不同客户端导入方式略有差异，参照所选用客户端的文档操作。",
+          "AI_FAQ_ANSWER_5": "基础版含普通线路节点池并解锁基础流媒体，旗舰版提供全节点原生流媒体解锁与 IPLC 专线游戏加速优化，团队版使用 VIP 专属高带宽节点。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "基础版、旗舰版、团队版分别适合什么用量？",
+          "AI_FAQ_QUESTION_2": "同时在线设备数量是怎么计算的？",
+          "AI_FAQ_QUESTION_3": "月付和年付在价格上差多少？",
+          "AI_FAQ_QUESTION_4": "在客户端里怎么导入订阅？",
+          "AI_FAQ_QUESTION_5": "不同套餐的线路和流媒体解锁有区别吗？",
+          "AI_FAQ_TITLE": "常见问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "iesiso.cn",
+    "host": "iesiso.cn"
+  },
+  "file_hashes": {
+    "index.html": "132d159e3ed093bdf215d87f78e4cb256a4ccbf15b77dcf24f7deb062ce2e560",
+    "sitemap.xml": "a9fc4c9de73c867be233b40434c2d79fc9c54df35ba2ed46c97f44ad3295660c",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "92db14b797b3bf28a595995585bf831ad1f487c8129ed5d4f2ed77f1b30f7d4b",
+    "robots.txt": "ae1feb82c30f07c79e0136fb2c495a2212f742963c555da986cb49b1c87ecdc3",
+    "c93498f92a7c907ae4231ecdcfea6b0f.txt": "f094d7e69c933430f1d1523c6ba95a536ffac667fab609dd29ea0258fac47a3c"
+  },
+  "revision": "3a793fb2d257e627217b9b61e2cb31a05797cbe2f01c0a9be9dcaca41f93f217"
+}
